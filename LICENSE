@@ -1,0 +1,18 @@
+Proprietary Software License
+
+Copyright (c) 2026 the copyright holder of this software. All rights reserved.
+
+This software and its source code (the "Software") are proprietary and confidential.
+
+No license is granted to use, copy, modify, merge, publish, distribute, sublicense, sell or
+host the Software, in whole or in part, except under a separate written license agreement
+with the copyright holder. Access to the source code alone does not grant any rights.
+
+The Software includes third-party open-source components (see package.json and
+package-lock.json). Each of those components is licensed under its own terms, which continue
+to apply to that component and are not changed by this notice.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

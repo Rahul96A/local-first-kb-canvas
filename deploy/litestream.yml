@@ -1,0 +1,19 @@
+# Litestream continuously replicates the SQLite database to Azure Blob Storage, so the sync
+# server can run on a scale-to-zero container with no persistent disk. On start the container
+# restores the latest replica (see docker-entrypoint.sh).
+#
+# Required environment:
+#   DATABASE_PATH                  path of the SQLite file inside the container
+#   AZURE_STORAGE_ACCOUNT          storage account name
+#   AZURE_STORAGE_CONTAINER        blob container for replicas
+#   LITESTREAM_AZURE_ACCOUNT_KEY   storage account key (read by Litestream directly)
+dbs:
+  - path: ${DATABASE_PATH}
+    replicas:
+      - type: abs
+        account-name: ${AZURE_STORAGE_ACCOUNT}
+        bucket: ${AZURE_STORAGE_CONTAINER}
+        path: sync-db
+        # A full snapshot twice a day; WAL segments in between. Keep three days of history.
+        snapshot-interval: 12h
+        retention: 72h

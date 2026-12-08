@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-server
+data
+*.db
+*.db-*
+.env
+.git
+.claude
+deploy/azure
+npm-debug.log*
